@@ -1,0 +1,13 @@
+{
+  "itemGroup.testnametemplate": "Example Mod Tab",
+  "block.testnametemplate.example_block": "Example Block",
+  "item.testnametemplate.example_item": "Example Item",
+
+  "testnametemplate.configuration.title": "Test_Name_Template Configs",
+  "testnametemplate.configuration.section.testnametemplate.common.toml": "Test_Name_Template Configs",
+  "testnametemplate.configuration.section.testnametemplate.common.toml.title": "Test_Name_Template Configs",
+  "testnametemplate.configuration.items": "Item List",
+  "testnametemplate.configuration.logDirtBlock": "Log Dirt Block",
+  "testnametemplate.configuration.magicNumberIntroduction": "Magic Number Text",
+  "testnametemplate.configuration.magicNumber": "Magic Number"
+}
